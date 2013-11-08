@@ -1,14 +1,14 @@
-Find out Installed JDK:
+* Find out Installed JDK:
 
-dpkg --list | grep jdk
+> dpkg --list | grep jdk
 
-If you’ve already installed OpenJDK. Remove it by running this command:
+* If you’ve already installed OpenJDK. Remove it:
 
-sudo apt-get purge openjdk*
+> sudo apt-get purge openjdk*
 
-To add the ppa:
+* To add the ppa:
 
-sudo add-apt-repository ppa:webupd8team/java
+> sudo add-apt-repository ppa:webupd8team/java
 
 Update:
 
