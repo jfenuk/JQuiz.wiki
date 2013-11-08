@@ -1,8 +1,8 @@
-* Find out Installed JDK (`optional`):
+* Find out Installed JDK `optional`:
 
 > dpkg --list | grep jdk
 
-* If you’ve already installed OpenJDK. Remove it:
+* If you’ve already installed OpenJDK. Remove it `optional`:
 
 > sudo apt-get purge openjdk*
 
@@ -14,7 +14,7 @@
 
 > sudo apt-get update
 
-* To install Oracle Java 8:
+* To install Oracle Java 8 `optional`:
 
 > sudo apt-get install oracle-java8-installer
 
@@ -22,7 +22,7 @@
 
 > sudo apt-get install oracle-java7-installer
 
-* To install the Java 6:
+* To install the Java 6 `optional`:
 
 > sudo apt-get install oracle-java6-installer
 
@@ -32,7 +32,7 @@ To automatically set up the Java 7 environment variables, you can install the fo
 
 > sudo apt-get install oracle-java7-set-default
 
-* Removing Oracle Java 7:
+* Removing Oracle Java 7 `optional`:
 
 If you don't want to use Oracle Java (JDK) 7 anymore and want to go back to OpenJDK, all you have to do is remove the Oracle JDK7 Installer and the previous Java (OpenJDK, etc.) version will be used:
 
