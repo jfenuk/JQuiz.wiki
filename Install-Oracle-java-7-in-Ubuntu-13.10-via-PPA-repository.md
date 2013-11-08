@@ -43,4 +43,5 @@ If you don't want to use Oracle Java (JDK) 7 anymore and want to go back to Open
 
 Links:
 [UbuntuHandbook](http://ubuntuhandbook.org/index.php/2013/07/install-oracle-java-6-7-8-on-ubuntu-13-10/)
+
 (www.webupd8.org)[http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html]
