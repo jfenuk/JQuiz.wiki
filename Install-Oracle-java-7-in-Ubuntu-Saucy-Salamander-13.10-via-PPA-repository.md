@@ -10,33 +10,33 @@
 
 > sudo add-apt-repository ppa:webupd8team/java
 
-Update:
+* Update:
 
-sudo apt-get update
+> sudo apt-get update
 
-To install Oracle Java 8:
+* To install Oracle Java 8:
 
-sudo apt-get install oracle-java8-installer
+> sudo apt-get install oracle-java8-installer
 
-To install Oracle Java 7:
+* To install Oracle Java 7:
 
-sudo apt-get install oracle-java7-installer
+> sudo apt-get install oracle-java7-installer
 
-To install the Java 6:
+* To install the Java 6:
 
-sudo apt-get install oracle-java6-installer
+> sudo apt-get install oracle-java6-installer
 
-Setting Java environment variables:
+* Setting Java environment variables:
 
 To automatically set up the Java 7 environment variables, you can install the following package:
 
-sudo apt-get install oracle-java7-set-default
+> sudo apt-get install oracle-java7-set-default
 
-Removing Oracle Java 7:
+* Removing Oracle Java 7:
 
 If you don't want to use Oracle Java (JDK) 7 anymore and want to go back to OpenJDK, all you have to do is remove the Oracle JDK7 Installer and the previous Java (OpenJDK, etc.) version will be used:
 
-sudo apt-get remove oracle-java7-installer
+> sudo apt-get remove oracle-java7-installer
 
 
 
