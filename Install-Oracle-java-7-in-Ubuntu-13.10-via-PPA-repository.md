@@ -1,4 +1,4 @@
-* Find out Installed JDK:
+* Find out Installed JDK (> optional):
 
 > dpkg --list | grep jdk
 
