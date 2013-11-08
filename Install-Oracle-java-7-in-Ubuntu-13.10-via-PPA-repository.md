@@ -32,6 +32,10 @@ To automatically set up the Java 7 environment variables, you can install the fo
 
 > sudo apt-get install oracle-java7-set-default
 
+To automatically set up the Java 8 environment variables `optional`:
+
+> sudo apt-get install oracle-java8-set-default
+
 * Removing Oracle Java 7 `optional`:
 
 If you don't want to use Oracle Java (JDK) 7 anymore and want to go back to OpenJDK, all you have to do is remove the Oracle JDK7 Installer and the previous Java (OpenJDK, etc.) version will be used:
