@@ -14,17 +14,18 @@
 
 > sudo apt-get update
 
-* To install Oracle Java 8 `optional`:
+* To install the Java 6:
 
-> sudo apt-get install oracle-java8-installer
+> sudo apt-get install oracle-java6-installer
 
 * To install Oracle Java 7:
 
 > sudo apt-get install oracle-java7-installer
 
-* To install the Java 6 `optional`:
+* To install Oracle Java 8:
 
-> sudo apt-get install oracle-java6-installer
+> sudo apt-get install oracle-java8-installer
+
 
 * Setting Java environment variables:
 
