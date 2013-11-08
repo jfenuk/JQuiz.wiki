@@ -38,6 +38,10 @@ If you don't want to use Oracle Java (JDK) 7 anymore and want to go back to Open
 
 > sudo apt-get remove oracle-java7-installer
 
+* Check that all JDK packages have been removed `optional`:
+
+> sudo dpkg --list | grep -i jdk
+
 
 
 
