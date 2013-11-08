@@ -1,7 +1,5 @@
 * Find out Installed JDK (> optional):
 
-***
-
 > dpkg --list | grep jdk
 
 * If you’ve already installed OpenJDK. Remove it:
