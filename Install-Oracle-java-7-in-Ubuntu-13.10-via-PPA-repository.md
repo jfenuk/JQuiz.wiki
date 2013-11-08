@@ -18,6 +18,10 @@
 
 > sudo apt-get install oracle-java7-installer
 
+***
+
+> This package provides Oracle Java JDK 7 (which includes Java JDK, JRE and the Java browser plugin). However, you can't only install Oracle JRE - the PPA only provides the full Oracle JDK7 package.
+
 * Setting Java environment variables:
 
 To automatically set up the Java 7 environment variables, you can install the following package:
