@@ -1,4 +1,5 @@
 * In Ubuntu 14.04,search “remote” in **Dash** to open **Remmina Remote Desktop Client**;
+
 ![Remmina Remote Desktop Client](http://www.ubuntututorials.com/wp-content/uploads/2012/06/remminardc.png)
 * Click the PLUS button to add a profile,then input related information for Windows RDP,such as computer name or IP address,username and password of Win;
 
