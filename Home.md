@@ -16,3 +16,6 @@ Welcome to the JQuiz wiki!
 
 **MongoDB:**
 * [http://www.mongodb.com/presentations](http://www.mongodb.com/presentations)
+
+**Other:**
+* [semantic versioning](http://semver.org/)
