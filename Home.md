@@ -13,3 +13,6 @@ Welcome to the JQuiz wiki!
 
 **Linux:**
 * [How to find a directory on linux?](/jfenuk/JQuiz/wiki/How-to-find-a-directory-on-linux%3F)
+
+**MongoDB:**
+* [http://www.mongodb.com/presentations](http://www.mongodb.com/presentations)
