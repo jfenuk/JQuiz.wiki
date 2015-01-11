@@ -1,0 +1,15 @@
+* `sudo apt-get update`
+* `sudo apt-get install tomcat7`
+* `sudo apt-get install tomcat7-docs tomcat7-admin tomcat7-examples`
+* `sudo nano /etc/tomcat7/tomcat-users.xml`
+* add a user who can access the `manager-gui` and `admin-gui`:
+> <tomcat-users>
+> <user username="admin" password="password" roles="manager-gui,admin-gui"/>
+> </tomcat-users>
+
+* `sudo service tomcat7 restart`
+
+1. [http://localhost:8080](http://localhost:8080)
+2. [http://localhost:8080/docs/](http://localhost:8080/docs/)
+3. [http://localhost:8080/examples/](http://localhost:8080/examples/)
+4. [http://localhost:8080/manager/html/](http://localhost:8080/manager/html/)
