@@ -22,7 +22,7 @@ Welcome to the JQuiz wiki!
 * [How to find a directory on linux?](/jfenuk/JQuiz/wiki/How-to-find-a-directory-on-linux%3F)
 
 **MongoDB:**
-* [http://www.mongodb.com/presentations](http://www.mongodb.com/presentations)
+* [MongoDB | Presentations](http://www.mongodb.com/presentations)
 
 **Other:**
 * [semantic versioning](http://semver.org/)
