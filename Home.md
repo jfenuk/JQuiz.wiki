@@ -4,11 +4,13 @@ Welcome to the JQuiz wiki!
 * [Checking Ubuntu Version](/jfenuk/JQuiz/wiki/Checking-Ubuntu-Version)
 * [How do I check if I have a 32 bit or a 64 bit Ubuntu?](/jfenuk/JQuiz/wiki/How-do-I-check-if-I-have-a-32-bit-or-a-64-bit-Ubuntu%3F)
 * [How can I solve Unable to lock the administration directory ( var lib dpkg )](/jfenuk/JQuiz/wiki/How-can-I-solve-Unable-to-lock-the-administration-directory-(-var-lib-dpkg-))
-* [Install Oracle java 7 in Ubuntu 13.10 via PPA repository](/jfenuk/JQuiz/wiki/Install-Oracle-java-7-in-Ubuntu-13.10-via-PPA-repository)
 * [How to Install Skype in Ubuntu 14.04](/jfenuk/JQuiz/wiki/How-to-Install-Skype-in-Ubuntu-14.04)
 * [How to setup OpenVPN Client](/jfenuk/JQuiz/wiki/How-to-setup-OpenVPN-Client)
 * [Connect to windows remote desktop from ubuntu 14.04](/jfenuk/JQuiz/wiki/Connect-to-windows-remote-desktop-from-ubuntu-14.04)
 * [Как настроить нормальную частоту и разрешение? Как рассчитать modeline?](/jfenuk/JQuiz/wiki/%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D1%87%D0%B0%D1%81%D1%82%D0%BE%D1%82%D1%83-%D0%B8-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%3F-%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-modeline%3F)
+
+**Java:**
+* [Install Oracle java 7 in Ubuntu 13.10 via PPA repository](/jfenuk/JQuiz/wiki/Install-Oracle-java-7-in-Ubuntu-13.10-via-PPA-repository)
 
 **Tomcat:**
 * [How To Install Apache Tomcat 7 on Ubuntu 14.04 via Apt Get](/jfenuk/JQuiz/wiki/How-To-Install-Apache-Tomcat-7-on-Ubuntu-14.04-via-Apt-Get)
