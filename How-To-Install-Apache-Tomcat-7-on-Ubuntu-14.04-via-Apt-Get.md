@@ -3,9 +3,10 @@
 * `sudo apt-get install tomcat7-docs tomcat7-admin tomcat7-examples`
 * `sudo nano /etc/tomcat7/tomcat-users.xml`
 * add a user who can access the `manager-gui` and `admin-gui`:
-> <tomcat-users>
-> <user username="admin" password="password" roles="manager-gui,admin-gui"/>
-> </tomcat-users>
+
+`<tomcat-users>
+<user username="admin" password="password" roles="manager-gui,admin-gui"/>
+</tomcat-users>`
 
 * `sudo service tomcat7 restart`
 
@@ -13,3 +14,5 @@
 2. [http://localhost:8080/docs/](http://localhost:8080/docs/)
 3. [http://localhost:8080/examples/](http://localhost:8080/examples/)
 4. [http://localhost:8080/manager/html/](http://localhost:8080/manager/html/)
+
+[www.digitalocean.com](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get)
