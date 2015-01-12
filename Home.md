@@ -24,6 +24,7 @@ Welcome to the JQuiz wiki!
 
 **Linux:**
 * [How to find a directory on linux?](/jfenuk/JQuiz/wiki/How-to-find-a-directory-on-linux%3F)
+* [View hidden files in terminal with ls](https://github.com/jfenuk/JQuiz/wiki/View-hidden-files-in-terminal-with-ls)
 
 **MongoDB:**
 * [MongoDB | Presentations](http://www.mongodb.com/presentations)
