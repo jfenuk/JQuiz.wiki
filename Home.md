@@ -3,6 +3,7 @@ Welcome to the JQuiz wiki!
 **Ubuntu:**
 * [Checking Ubuntu Version](/jfenuk/JQuiz/wiki/Checking-Ubuntu-Version)
 * [How do I check if I have a 32 bit or a 64 bit Ubuntu?](/jfenuk/JQuiz/wiki/How-do-I-check-if-I-have-a-32-bit-or-a-64-bit-Ubuntu%3F)
+* [Ubuntu: How do I restart shutdown from a terminal?](/jfenuk/JQuiz/wiki/Ubuntu:-How-do-I-restart--shutdown-from-a-terminal%3F)
 * [How can I solve Unable to lock the administration directory ( var lib dpkg )](/jfenuk/JQuiz/wiki/How-can-I-solve-Unable-to-lock-the-administration-directory-(-var-lib-dpkg-))
 * [How to Install Skype in Ubuntu 14.04](/jfenuk/JQuiz/wiki/How-to-Install-Skype-in-Ubuntu-14.04)
 * [How to setup OpenVPN Client](/jfenuk/JQuiz/wiki/How-to-setup-OpenVPN-Client)
