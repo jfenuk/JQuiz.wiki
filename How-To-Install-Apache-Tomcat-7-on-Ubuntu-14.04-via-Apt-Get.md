@@ -4,6 +4,8 @@
 * add a user who can access the `manager-gui` and `admin-gui`:
 * ` sed -i 's/<tomcat-users>/<tomcat-users>\n<user username="user" password="password" roles="manager-gui,admin-gui"\/>/' /etc/tomcat7/tomcat-users.xml`
 
+* prevent the system-wide Tomcat from automatically starting at boot by running:
+* `sudo update-rc.d tomcat7 disable`
 * `sudo service tomcat7 restart`
 
 1. [http://localhost:8080](http://localhost:8080)
