@@ -6,7 +6,7 @@
 
 * prevent the system-wide Tomcat from automatically starting at boot by running:
 * `sudo update-rc.d tomcat7 disable`
-* `sudo service tomcat7 restart`
+* `sudo service tomcat7 start`
 
 1. [http://localhost:8080](http://localhost:8080)
 2. [http://localhost:8080/docs/](http://localhost:8080/docs/)
