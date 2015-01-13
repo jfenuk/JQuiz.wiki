@@ -1,5 +1,7 @@
-sudo apt-get update
-sudo apt-get install tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples -y
+sudo add-apt-repository ppa:webupd8team/java --yes
+sudo apt-get update --yes
+echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | sudo debconf-set-selections
+sudo apt-get install -y oracle-java7-installer oracle-java7-set-default maven tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples -y
 
 echo '<------------ Phrase 1 is done. -------------------->'
 sleep 3
