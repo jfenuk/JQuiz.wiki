@@ -3,7 +3,7 @@ sudo add-apt-repository ppa:webupd8team/java --yes
 sudo apt-get update --yes
 sudo apt-get upgrade --yes
 echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | sudo debconf-set-selections
-sudo apt-get install -y oracle-java7-installer oracle-java7-set-default maven tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples -y
+sudo apt-get install -y oracle-java7-installer oracle-java7-set-default maven tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples xmllint -y
 
 cd /usr/share/tomcat7
 sudo ln -s /var/lib/tomcat7/conf conf
@@ -18,3 +18,46 @@ sudo -H -u tomcat7 bash -c "sed -i 's/<tomcat-users>/<tomcat-users>\n<user usern
 
 
 sudo service tomcat7 restart
+
+cd ~/Downloads
+wget ftp.halifax.rwth-aachen.de/eclipse/technology/epp/downloads/release/release.xml
+ 
+eclipse_version=`xmllint --xpath '//present/text()' release.xml`
+directory=$eclipse_version
+filename=${eclipse_version////-}
+ 
+ 
+if [ "$HOSTTYPE" = "x86_64" ]; then
+	eclipse_bit="-x86_64"
+else
+	eclipse_bit=""
+fi
+ 
+url="ftp.halifax.rwth-aachen.de/eclipse/technology/epp/downloads/release/"$directory"/eclipse-jee-"$filename"-linux-gtk"$eclipse_bit".tar.gz"
+
+wget $url
+
+tar xzf "eclipse-jee-"$filename"-linux-gtk"$eclipse_bit".tar.gz"
+ 
+sudo mv eclipse /opt/eclipse
+sudo chmod -R 755 /opt/eclipse
+sudo chmod +x /opt/eclipse/eclipse
+
+eclipse_desktop_entry_and_programming_shortcut_group="
+[Desktop Entry]
+Version=4.3.0
+Type=Application
+Terminal=false
+Exec=/opt/eclipse/eclipse
+Name=Eclipse
+Icon=/opt/eclipse/icon.xpm
+X-Ayatana-Desktop-Shortcuts=Eclipse
+ 
+[Programming Shortcut Group]
+Name=Eclipse
+Exec=/opt/eclipse/eclipse
+TargetEnviropment=Unity"
+ 
+echo -e "$eclipse_desktop_entry_and_programming_shortcut_group" | sudo tee /usr/share/applications/eclipse.desktop
+ 
+echo Done!
