@@ -1,9 +1,9 @@
-
+#!/bin/bash
 sudo add-apt-repository ppa:webupd8team/java --yes
 sudo apt-get update --yes
 sudo apt-get upgrade --yes
 echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | sudo debconf-set-selections
-sudo apt-get install -y oracle-java7-installer oracle-java7-set-default maven tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples xmllint -y
+sudo apt-get install -y oracle-java7-installer oracle-java7-set-default maven tomcat7 tomcat7-docs tomcat7-admin tomcat7-examples libxml2-utils -y
 
 cd /usr/share/tomcat7
 sudo ln -s /var/lib/tomcat7/conf conf
