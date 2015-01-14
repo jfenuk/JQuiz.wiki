@@ -65,4 +65,8 @@ sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /et
 sudo apt-get update
 sudo apt-get install google-chrome-stable
 
+sudo apt-get install git --yes
+git config --global user.email "jfenuk@gmail.com"
+git config --global user.name "Eugene Fenuk"
+
 echo Done!
