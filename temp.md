@@ -14,7 +14,7 @@ sudo chmod -R 777 /usr/share/tomcat7/conf
 sudo chgrp -R tomcat7 /etc/tomcat7
 sudo chmod -R g+w /etc/tomcat7 
 
-sudo -H -u tomcat7 bash -c "sed -i 's/<tomcat-users>/<tomcat-users>\n<user username=\"user\" password=\"password\" roles=\"manager-gui,admin-gui\"\/>/' /etc/tomcat7/tomcat-users.xml"
+sudo -H -u tomcat7 bash -c "sed -i 's/<tomcat-users>/<tomcat-users>\n<user username=\"admin\" password=\"password\" roles=\"manager-gui,admin-gui\"\/>/' /etc/tomcat7/tomcat-users.xml"
 
 
 sudo service tomcat7 restart
