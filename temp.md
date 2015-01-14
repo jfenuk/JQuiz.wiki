@@ -60,4 +60,9 @@ TargetEnviropment=Unity"
  
 echo -e "$eclipse_desktop_entry_and_programming_shortcut_group" | sudo tee /usr/share/applications/eclipse.desktop
  
+wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+sudo apt-get update
+sudo apt-get install google-chrome-stable
+
 echo Done!
