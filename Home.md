@@ -7,6 +7,7 @@ Welcome to the JQuiz wiki!
 * [How can I solve Unable to lock the administration directory ( var lib dpkg )](/jfenuk/JQuiz/wiki/How-can-I-solve-Unable-to-lock-the-administration-directory-(-var-lib-dpkg-))
 * [How to Install Skype in Ubuntu 14.04](/jfenuk/JQuiz/wiki/How-to-Install-Skype-in-Ubuntu-14.04)
 * [How to setup OpenVPN Client](/jfenuk/JQuiz/wiki/How-to-setup-OpenVPN-Client)
+* [ow to Install Google Chrome in Ubuntu](/jfenuk/JQuiz/wiki/How-to-Install-Google-Chrome-in-Ubuntu)
 * [Connect to windows remote desktop from ubuntu 14.04](/jfenuk/JQuiz/wiki/Connect-to-windows-remote-desktop-from-ubuntu-14.04)
 * [Как настроить нормальную частоту и разрешение? Как рассчитать modeline?](/jfenuk/JQuiz/wiki/%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D1%87%D0%B0%D1%81%D1%82%D0%BE%D1%82%D1%83-%D0%B8-%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%3F-%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-modeline%3F)
 
