@@ -69,4 +69,9 @@ sudo apt-get install git --yes
 git config --global user.email "jfenuk@gmail.com"
 git config --global user.name "Eugene Fenuk"
 
+sudo add-apt-repository ppa:rabbitvcs/ppa --yes
+sudo sh -c 'codename=`lsb_release --codename | cut -f2` && echo "deb http://ppa.launchpad.net/rabbitvcs/ppa/ubuntu "$codename" main" >> /etc/apt/sources.list.d/rabbitvcs.list'
+sudo apt-get update
+sudo apt-get install rabbitvcs-nautilus3 rabbitvcs-thunar rabbitvcs-gedit rabbitvcs-cli --yes
+
 echo Done!
