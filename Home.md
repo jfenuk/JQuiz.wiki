@@ -19,7 +19,7 @@ Welcome to the JQuiz wiki!
 * [How To Install Apache Tomcat 7 on Ubuntu 14.04 via Apt Get](/jfenuk/JQuiz/wiki/How-To-Install-Apache-Tomcat-7-on-Ubuntu-14.04-via-Apt-Get)
 
 **Maven:**
-* [Install Apache Maven 3.2.1 in Ubuntu 14.04](/github.com/jfenuk/JQuiz/wiki/Install-Apache-Maven-3.2.1-in-Ubuntu-14.04)
+* [Install Apache Maven 3.2.1 in Ubuntu 14.04](/jfenuk/JQuiz/wiki/Install-Apache-Maven-3.2.1-in-Ubuntu-14.04)
 * [ Apache Tomcat Maven Plugin | Usage](http://tomcat.apache.org/maven-plugin-trunk/tomcat7-maven-plugin/usage.html)
 * [Apache Tomcat Maven Plugin | tomcat7:deploy](http://tomcat.apache.org/maven-plugin-2.1/tomcat7-maven-plugin/deploy-mojo.html)
 * [Apache Tomcat Maven Plugin | tomcat7:run](http://tomcat.apache.org/maven-plugin-trunk/tomcat7-maven-plugin/run-mojo.html)
