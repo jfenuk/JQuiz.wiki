@@ -17,6 +17,7 @@ Welcome to the JQuiz wiki!
 
 **Tomcat:**
 * [How To Install Apache Tomcat 7 on Ubuntu 14.04 via Apt Get](/jfenuk/JQuiz/wiki/How-To-Install-Apache-Tomcat-7-on-Ubuntu-14.04-via-Apt-Get)
+* [Servlet 3.0 deployment descriptor](https://github.com/jfenuk/JQuiz/wiki/Servlet-3.0-deployment-descriptor)
 
 **Maven:**
 * [Install Apache Maven 3.2.1 in Ubuntu 14.04](/jfenuk/JQuiz/wiki/Install-Apache-Maven-3.2.1-in-Ubuntu-14.04)
