@@ -25,6 +25,7 @@ Welcome to the JQuiz wiki!
 * [ Apache Tomcat Maven Plugin | Usage](http://tomcat.apache.org/maven-plugin-trunk/tomcat7-maven-plugin/usage.html)
 * [Apache Tomcat Maven Plugin | tomcat7:deploy](http://tomcat.apache.org/maven-plugin-2.1/tomcat7-maven-plugin/deploy-mojo.html)
 * [Apache Tomcat Maven Plugin | tomcat7:run](http://tomcat.apache.org/maven-plugin-trunk/tomcat7-maven-plugin/run-mojo.html)
+* [Maven by Example](https://github.com/jfenuk/JQuiz/wiki/Maven-by-Example)
 
 **Linux:**
 * [How to find a directory on linux?](/jfenuk/JQuiz/wiki/How-to-find-a-directory-on-linux%3F)
