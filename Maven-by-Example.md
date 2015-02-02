@@ -1,0 +1,1 @@
+[Maven by Example](http://books.sonatype.com/mvnex-book/reference/)
